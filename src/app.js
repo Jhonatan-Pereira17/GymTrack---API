@@ -55,13 +55,13 @@ app.get("/api/health", (req, res) => {
 // ─────────────────────────────────────────────
 // 5. Rotas da aplicação (serão adicionadas nas próximas etapas)
 // ─────────────────────────────────────────────
-// import usuariosRoutes from "./routes/usuarios.routes.js";
+import usuariosRoutes from "./routes/usuarios.routes.js";
 // import exerciciosRoutes from "./routes/exercicios.routes.js";
 // import treinosRoutes from "./routes/treinos.routes.js";
 // import itensTreinoRoutes from "./routes/itensTreino.routes.js";
 // import historicoRoutes from "./routes/historico.routes.js";
 
-// app.use("/api/usuarios", usuariosRoutes);
+app.use("/api/usuarios", usuariosRoutes);
 // app.use("/api/exercicios", exerciciosRoutes);
 // app.use("/api/treinos", treinosRoutes);
 // app.use("/api/itens-treino", itensTreinoRoutes);
