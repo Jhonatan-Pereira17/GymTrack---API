@@ -1,0 +1,23 @@
+# Dependências do Node.js (nunca vão para o repositório)
+node_modules/
+
+# Banco de dados (gerado automaticamente)
+banco.db
+
+# Variáveis de ambiente (dados sensíveis)
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor de código
+.vscode/
+.idea/
+*.swp

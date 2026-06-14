@@ -1,0 +1,21 @@
+{
+  "name": "gymtrack-api",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de treinos e exercícios",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": ["gym", "fitness", "api", "rest", "node", "express"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
